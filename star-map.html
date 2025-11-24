@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories | Star Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="page-star-map">
+
+  <!-- Same NAV as other pages -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <a href="login.html" class="nav-btn nav-link">Login</a>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Star Map</h1>
+    <p>Explore stars linked to stories near a chosen location.</p>
+  </header>
+
+  <main class="map-layout">
+    <!-- Left: map controls -->
+    <section class="map-controls">
+      <h2>Find Stars</h2>
+      <label>
+        Location
+        <input type="text" placeholder="Enter city or place..." />
+      </label>
+
+      <label>
+        Radius (km)
+        <input type="range" min="5" max="200" value="50" />
+      </label>
+
+      <button>Search stars</button>
+    </section>
+
+    <!-- Right: map & results (placeholder for now) -->
+    <section class="map-view">
+      <div class="map-placeholder">
+        <!-- Later: actual map / canvas -->
+        <p>Map preview coming soon – prototype shows layout only.</p>
+      </div>
+
+      <div class="map-results">
+        <h3>Stars in this area</h3>
+        <ul>
+          <li>★ Star for “Grandma’s Story”</li>
+          <li>★ Star for “First Day in Sydney”</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+    <script src="script.js"></script>
+  <script src="star-map.js"></script>
+</body>
+</html>

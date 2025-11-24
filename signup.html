@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories – Sign up</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="page-signup">
+
+  <!-- GLOBAL NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <a href="login.html" class="nav-btn nav-link">Login</a>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Star Stories</h1>
+    <p>Create an account to begin linking your family stories to the stars.</p>
+  </header>
+
+  <main>
+    <section class="auth-container">
+      <h2>Sign up</h2>
+
+      <!-- For prototype: after signup, go to login page -->
+      <form class="auth-form" action="login.html">
+        <label>
+          Full name
+          <input type="text" placeholder="Your full name" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+
+        <label>
+          Password
+          <input type="password" placeholder="Create a password" required>
+        </label>
+
+        <label>
+          Confirm password
+          <input type="password" placeholder="Repeat your password" required>
+        </label>
+
+        <label>
+          Family name / Star group
+          <input type="text" placeholder="e.g. Pires Family" required>
+        </label>
+
+        <button type="submit" class="btn-primary">Create account</button>
+
+        <p class="auth-switch">
+          Already have an account?
+          <a href="login.html">Login</a>
+        </p>
+
+        <p class="note">
+          (Prototype only – this form does not store real data.)
+        </p>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>

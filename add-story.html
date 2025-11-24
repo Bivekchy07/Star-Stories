@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories – Add New Story</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="page-add-story">
+
+ <!-- GLOBAL NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <a href="login.html" class="nav-btn nav-link">Login</a>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-top">
+      <h1>Star Stories</h1>
+
+      <div class="hero-actions">
+        <a href="index.html" class="nav-btn nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-btn nav-link">Dashboard</a>
+        <a href="my-stories.html" class="nav-btn nav-link">My Stories</a>
+      </div>
+    </div>
+
+    <p>Link a new memory to a star by following the steps below.</p>
+  </header>
+
+  <main>
+    <!-- STEP INDICATOR -->
+    <section class="stepper">
+      <div class="step active" data-step="1">
+        <div class="step-circle">1</div>
+        <div class="step-label">Basics</div>
+      </div>
+
+      <div class="step" data-step="2">
+        <div class="step-circle">2</div>
+        <div class="step-label">Media</div>
+      </div>
+
+      <div class="step" data-step="3">
+        <div class="step-circle">3</div>
+        <div class="step-label">Link Star</div>
+      </div>
+
+      <div class="step" data-step="4">
+        <div class="step-circle">4</div>
+        <div class="step-label">Privacy</div>
+      </div>
+
+      <div class="step" data-step="5">
+        <div class="step-circle">5</div>
+        <div class="step-label">Review &amp; Submit</div>
+      </div>
+    </section>
+
+    <!-- MULTI-STEP FORM -->
+    <section class="add-story">
+      <form id="addStoryForm">
+        <!-- STEP 1: BASICS -->
+        <div class="form-step active" data-step="1">
+          <h2>Step 1 – Basics</h2>
+          <p class="step-intro">Tell us who this star is for and give the story a title.</p>
+
+          <label>
+            Person’s name
+            <input type="text" name="personName" placeholder="e.g. Sandra Pires" required />
+          </label>
+
+          <label>
+            Relationship
+            <input type="text" name="relationship" placeholder="e.g. Grandmother, Father, Friend" required />
+          </label>
+
+          <label>
+            Story title
+            <input type="text" name="storyTitle" placeholder="e.g. The Ultimate Family Tree" required />
+          </label>
+
+          <label>
+            Story text
+            <textarea name="storyText" rows="5" placeholder="Write the memory, message, or story here..." required></textarea>
+          </label>
+
+          <div class="step-buttons">
+            <button type="button" class="btn-primary next-step">Next: Media</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: MEDIA -->
+        <div class="form-step" data-step="2">
+          <h2>Step 2 – Media</h2>
+          <p class="step-intro">
+            Add photos, audio, or a short video. For this prototype, we only simulate uploads.
+          </p>
+
+          <label>
+            Photo (optional)
+            <input type="file" name="photo" accept="image/*" />
+          </label>
+
+          <label>
+            Audio message (optional)
+            <input type="file" name="audio" accept="audio/*" />
+          </label>
+
+          <label>
+            Video (max ~5 minutes, optional)
+            <input type="file" name="video" accept="video/*" />
+          </label>
+
+          <p class="note">
+            In this prototype, files are not actually stored – this shows the intended design.
+          </p>
+
+          <div class="step-buttons">
+            <button type="button" class="btn-secondary prev-step">Back</button>
+            <button type="button" class="btn-primary next-step">Next: Link Star</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: LINK STAR -->
+<div class="form-step" data-step="3">
+  <h2>Step 3 – Link Star</h2>
+  <p class="step-intro">
+    Choose where this story will appear in your family sky. Click inside the box to place the star.
+  </p>
+
+  <!-- NEW: CLICKABLE MAP PICKER -->
+  <section class="map-picker">
+    <h3>Choose Star Position</h3>
+    <p class="small-hint">Click anywhere inside the box to place your star.</p>
+
+    <div class="map-picker-box" id="mapPicker">
+      <div class="map-picker-star" id="mapPickerStar"></div>
+    </div>
+
+    <div class="coord-fields">
+      <label>
+        Star X (px)
+        <input type="number" id="starX" name="starX" readonly required />
+      </label>
+
+      <label>
+        Star Y (px)
+        <input type="number" id="starY" name="starY" readonly required />
+      </label>
+    </div>
+  </section>
+
+  <!-- existing family field stays the same -->
+  <label>
+    Family group / token
+    <input type="text" name="familyGroup" placeholder="e.g. PIRES-FAMILY" required />
+  </label>
+
+  <div class="step-buttons">
+    <button type="button" class="btn-secondary prev-step">Back</button>
+    <button type="button" class="btn-primary next-step">Next: Privacy</button>
+  </div>
+</div>
+
+        <!-- STEP 4: PRIVACY & TRIBUTE -->
+        <div class="form-step" data-step="4">
+          <h2>Step 4 – Privacy & Tribute</h2>
+          <p class="step-intro">
+            Decide who can see this story and add a small tribute message if you like.
+          </p>
+
+          <label>
+            Visibility
+            <select name="visibility" required>
+              <option value="public">Public – anyone can view this star story</option>
+              <option value="family">Family only – requires family token</option>
+            </select>
+          </label>
+
+          <label>
+            Tribute message (optional)
+            <textarea name="tribute" rows="3" placeholder="e.g. ‘We love you and your stories will live on in our sky.’"></textarea>
+          </label>
+
+          <div class="step-buttons">
+            <button type="button" class="btn-secondary prev-step">Back</button>
+            <button type="button" class="btn-primary next-step">Next: Review</button>
+          </div>
+        </div>
+
+        <!-- STEP 5: REVIEW & SUBMIT -->
+        <div class="form-step" data-step="5">
+          <h2>Step 5 – Review & Submit</h2>
+          <p class="step-intro">
+            Check that everything looks right before saving this story to your star map.
+          </p>
+
+          <!-- These will be filled by JavaScript -->
+          <div class="review-box">
+            <h3>Story summary</h3>
+            <p><strong>Name:</strong> <span id="reviewName"></span></p>
+            <p><strong>Relationship:</strong> <span id="reviewRelationship"></span></p>
+            <p><strong>Title:</strong> <span id="reviewTitle"></span></p>
+            <p><strong>Story:</strong> <span id="reviewText"></span></p>
+            <p><strong>Star coordinates:</strong> <span id="reviewCoords"></span></p>
+            <p><strong>Family group:</strong> <span id="reviewFamily"></span></p>
+            <p><strong>Visibility:</strong> <span id="reviewVisibility"></span></p>
+            <p><strong>Tribute:</strong> <span id="reviewTribute"></span></p>
+          </div>
+
+          <div class="step-buttons">
+            <button type="button" class="btn-secondary prev-step">Back</button>
+            <button type="submit" class="btn-primary">Submit Story</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- We will create this file next -->
+  <script src="add-story.js"></script>
+</body>
+</html>
+

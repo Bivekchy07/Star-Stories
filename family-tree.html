@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories – Family Tree</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="page-family-tree">
+
+      <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <a href="login.html" class="nav-btn nav-link">Login</a>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- NAV WILL GO HERE NEXT -->
+
+  <header class="hero">
+    <h1>Family Tree</h1>
+    <p>View your family members in a visual tree or list view.</p>
+  </header>
+
+<main>
+  <section class="family-tree-wrapper">
+
+    <!-- Toggle buttons -->
+    <div class="view-toggle">
+      <button class="toggle-btn active" data-view="tree">Visual Tree</button>
+      <button class="toggle-btn" data-view="list">List</button>
+    </div>
+
+    <!-- VISUAL TREE VIEW -->
+<div class="family-view tree-view active">
+  <!-- Top ancestor -->
+  <div class="tree-root">
+    <div class="person-card main-ancestor">
+      <h3>Sandra Pires</h3>
+      <p>Grandmother • “Treat everyone equally.”</p>
+    </div>
+  </div>
+
+  <!-- Parents / aunts level -->
+  <div class="tree-level">
+    <div class="connector-line"></div>
+    <div class="tree-children">
+      <div class="person-card">
+        <h3>John Pires</h3>
+        <p>Father • Silent supporter of the whole family.</p>
+      </div>
+
+      <div class="person-card">
+        <h3>Maria Pires</h3>
+        <p>Aunt • Keeper of old photos and stories.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Younger generation level -->
+  <div class="tree-level">
+    <div class="connector-line"></div>
+    <div class="tree-children">
+      <div class="person-card">
+        <h3>Bibek</h3>
+        <p>Grandchild • Building the digital family sky.</p>
+      </div>
+
+      <div class="person-card">
+        <h3>Glenn</h3>
+        <p>Family friend • Guides the stars and stories.</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="tree-note">
+    Add a new family member to your tree. This will appear in the Family Tree and List view.
+  </p>
+</div>
+
+    <!-- LIST VIEW -->
+<div class="family-view list-view">
+  <h2>Family Members (List View)</h2>
+  <p class="story-list-intro">
+    The same family members shown in a simple list of cards. This view is easier
+    for quickly scanning names and relationships.
+  </p>
+
+    <button class="nav-btn add-member-btn" id="openMemberModal">
+    + Add family member
+  </button>
+
+  <div class="story-grid">
+    <article class="story-card">
+      <h3>Sandra Pires</h3>
+      <p class="story-tag">Grandmother</p>
+      <p>“Treat everyone equally.” Central figure of the family tree.</p>
+    </article>
+
+    <article class="story-card">
+      <h3>John Pires</h3>
+      <p class="story-tag">Father</p>
+      <p>Silent supporter, working behind the scenes for the whole family.</p>
+    </article>
+
+    <article class="story-card">
+      <h3>Maria Pires</h3>
+      <p class="story-tag">Aunt</p>
+      <p>Keeper of old photos and stories that connect generations.</p>
+    </article>
+
+    <article class="story-card">
+      <h3>Bibek</h3>
+      <p class="story-tag">Grandchild</p>
+      <p>Helping bring family memories into a digital sky for future generations.</p>
+    </article>
+
+    <article class="story-card">
+      <h3>Glenn</h3>
+      <p class="story-tag">Family Friend / Co-founder</p>
+      <p>Supports the connection between astronomy and family storytelling.</p>
+    </article>
+  </div>
+</div>
+
+    <!-- ADD FAMILY MEMBER MODAL (PROTOTYPE) -->
+    <div class="modal-overlay" id="memberModal">
+      <div class="modal-content">
+        <button class="close-btn" id="closeMemberModal">×</button>
+        <h2>Add Family Member (Prototype)</h2>
+        <p class="story-list-intro">
+          Add a new family member to your tree. This will appear in the Family Tree and List view.
+        </p>
+
+        <form class="auth-form" id="memberForm">
+          <label for="memberName">Name</label>
+          <input id="memberName" name="memberName" type="text"
+                 placeholder="e.g. Sandra Pires" required />
+
+          <label for="memberRelation">Relationship</label>
+          <input id="memberRelation" name="memberRelation" type="text"
+                 placeholder="e.g. Grandmother, Father, Cousin" required />
+
+          <label for="memberNote">Short note</label>
+          <textarea id="memberNote" name="memberNote" rows="3"
+                    placeholder="Write a short note about this family member..."></textarea>
+
+          <button type="submit" class="primary-btn">
+            Save member to family tree
+          </button>
+        </form>
+      </div>
+    </div>
+
+
+  </section>
+</main>
+
+<script src="family-tree.js"></script>
+</body>
+</html>

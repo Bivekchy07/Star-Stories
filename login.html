@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories – Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="page-login">
+
+  <!-- GLOBAL NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <a href="login.html" class="nav-btn nav-link">Login</a>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Star Stories</h1>
+    <p>Login to visit your family’s stars and stories.</p>
+  </header>
+
+  <main>
+    <section class="auth-container">
+      <h2>Login</h2>
+
+      <form class="auth-form" action="dashboard.html">
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+
+        <label>
+          Password
+          <input type="password" placeholder="Enter your password" required>
+        </label>
+
+        <button type="submit" class="btn-primary">Login</button>
+
+        <p class="auth-switch">
+          Don’t have an account?
+          <a href="signup.html">Sign up</a>
+        </p>
+
+        <p class="note">
+          (For prototype only – this form is not storing real data.)
+        </p>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>

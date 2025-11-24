@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="page-home">
+
+  <!-- GLOBAL NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <!-- Login opens popup on home page -->
+        <button class="nav-btn nav-link" id="openLogin">Login</button>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO (TITLE + TAGLINE) -->
+  <header class="hero">
+    <h1>Star Stories</h1>
+    <p>Your story and the story of those you love will be linked to the stars.</p>
+  </header>
+
+  <main>
+    <section class="sky">
+      <h2>Sky full of stars</h2>
+      <p>Scroll down to see the starry background.</p>
+    </section>
+
+    <!-- ⭐ NEW STAR FIELD -->
+    <div class="stars"></div>
+  </main>
+
+  <!-- Story popup -->
+  <div class="story-popup" id="storyPopup">
+    <div class="story-content">
+      <button class="close-btn" id="closePopup">×</button>
+      <h2 id="storyTitle">Grandmother's Star</h2>
+      <p id="storyText">
+        This star is dedicated to our grandmother, who always said,
+        “Treat everyone equally.” Her stories will live here forever,
+        linked to this star in our family sky.
+      </p>
+    </div>
+  </div>
+
+    <!-- Login popup -->
+  <div class="login-popup" id="loginPopup">
+    <div class="login-content">
+      <button class="close-btn" id="closeLogin">×</button>
+
+      <section class="auth-container">
+        <h2>Login</h2>
+
+        <form class="auth-form">
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" required>
+          </label>
+
+          <label>
+            Family token
+            <input type="text" placeholder="e.g. PIRES-FAMILY-1234" required>
+          </label>
+
+          <label>
+            Password
+            <input type="password" placeholder="Enter your password" required>
+          </label>
+
+          <button type="submit" class="btn-primary">Login</button>
+
+          <p class="auth-switch">
+            Don’t have an account?
+            <a href="signup.html">Sign up</a>
+          </p>
+
+          <p class="note">
+            (Prototype only – private stories would require login + family token.)
+          </p>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

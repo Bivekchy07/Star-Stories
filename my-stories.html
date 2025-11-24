@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Star Stories – My Family Stories</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="page-my-stories">
+
+  <!-- GLOBAL NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Star Stories</a>
+
+      <div class="nav-links">
+        <a href="star-map.html" class="nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="add-story.html" class="nav-link">Add Story</a>
+        <a href="my-stories.html" class="nav-link">My Stories</a>
+        <a href="login.html" class="nav-btn nav-link">Login</a>
+        <a href="signup.html" class="nav-btn nav-link">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-top">
+      <h1>Star Stories</h1>
+
+      <div class="hero-actions">
+        <a href="index.html" class="nav-btn nav-link">Star Map</a>
+        <a href="dashboard.html" class="nav-btn nav-link">Dashboard</a>
+      </div>
+    </div>
+
+    <p>Browse the stories that have been linked to your family stars.</p>
+  </header>
+
+  <main>
+    <section class="story-list">
+      <h2>My Family Stories</h2>
+      <p class="story-list-intro">
+        This page lists sample stories from your family sky. In a full system,
+        these would load based on your login and family token.
+      </p>
+
+      <!-- SAMPLE STORIES FIRST -->
+      <div class="story-grid">
+        <article class="story-card">
+          <h3>Grandmother's Star</h3>
+          <p class="story-tag">Private • PIRES-FAMILY</p>
+          <p>
+            This star is dedicated to our grandmother, who always said,
+            “Treat everyone equally.” Her stories will live here forever,
+            linked to this star in our family sky.
+          </p>
+        </article>
+
+        <article class="story-card">
+          <h3>Father's Guiding Star</h3>
+          <p class="story-tag">Private • PIRES-FAMILY</p>
+          <p>
+            This star honours our father, who worked silently but always supported
+            the whole family. His strength and sacrifices shine here as a light for
+            future generations.
+          </p>
+        </article>
+
+        <article class="story-card">
+          <h3>Best Friend's Star</h3>
+          <p class="story-tag">Public story</p>
+          <p>
+            This star remembers a best friend who could always make us laugh,
+            even on our hardest days. Their joy, kindness, and memories live on
+            in this little point of light.
+          </p>
+        </article>
+      </div>
+
+      <!-- NOW DYNAMIC STORIES BELOW SAMPLE STORIES -->
+      <h2 style="margin-top: 3rem;">Recently added stories (prototype)</h2>
+      <p class="story-list-intro">
+        These stories were added using the “Add New Story” wizard in this browser.
+      </p>
+
+      <div class="story-grid" id="dynamicStories">
+        <!-- JavaScript will insert cards here -->
+      </div>
+
+    </section>
+  </main>
+
+  <script src="my-stories.js"></script>
+</body>
+</html>
